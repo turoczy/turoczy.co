@@ -136,6 +136,7 @@ GROUPS = [
  ("","<i>Customer.io</i> &mdash; Portland customer messaging platform, and a charter member of the quiet generation of Portland startups that just execute","https://customer.io/"),
  ("","<i>Freeland Spirits</i> &mdash; Jill Kuehler&rsquo;s women-owned Portland distillery, where the grain is grown on Cory Carman&rsquo;s Oregon ranch and everything else starts from scratch","https://freelandspirits.com/"),
  ("","<i>Graze</i> &mdash; feed-building on Bluesky&rsquo;s open social protocol, so the algorithm is yours instead of somebody else&rsquo;s","https://www.graze.social/"),
+ ("","<i>Revino</i> &mdash; Newberg&rsquo;s returnable, refillable glass wine bottles, so Oregon wineries can wash and reuse a bottle instead of making a new one","https://www.revinobottles.com/"),
  ("","<i>Riff</i> &mdash; Bend cold brew coffee, since reinvented as an energy drink. My position is marked failed, which is how a fair number of these go","https://letsriff.com/"),
  ("","<i>The Sports Bra</i> &mdash; Jenny Nguyen&rsquo;s bar that only shows women&rsquo;s sports, which turned out to be a very good idea","https://thesportsbraofficial.com/"),
  ("","<i>Tender Loving Empire</i> &mdash; Portland record label and craft shops, proving you can build a company out of making things by hand","https://tenderlovingempire.com/"),

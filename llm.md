@@ -29,7 +29,7 @@ Sometimes people pay me to help. That still surprises me.
 
 ## Receipts
 
-- **TEDxPortland** — “[An Introvert's Guide to Networking](https://www.youtube.com/watch?v=Cj98mr_wUA0),” 723,000+ views
+- **TEDxPortland** — “[An Introvert's Guide to Networking](https://www.youtube.com/watch?v=Cj98mr_wUA0),” 761,000+ views
 - ***[The Startup Community Way](https://bookshop.org/a/128693/9781119613602)*** — wrote the PIE sidebar on embracing failure for Brad Feld and Ian Hathaway's follow-up to *Startup Communities*
 - ***[It Takes a Valley](https://bookshop.org/a/128693/9798995796312)*** — one of the contributors to Anika Horn's field guide to the people who build the ecosystems that make entrepreneurship possible
 - **OECD** — cited in the *[International Compendium of Entrepreneurship Policies](https://www.oecd.org/content/dam/oecd/en/publications/reports/2020/10/international-compendium-of-entrepreneurship-policies_f5d154be/338f1873-en.pdf)* for a Silicon Florist post on the Zebra movement
@@ -98,11 +98,11 @@ I've been writing [**Silicon Florist**](https://siliconflorist.com) since 2007. 
 
 Some of the latest things I'm writing about:
 
-- [Building a bioscience company in Oregon? Apply for BioBuild by November 20, 2026](https://siliconflorist.com/2026/11/04/building-a-bioscience-company-in-oregon-apply-for-biobuild-by-november-20-2026/)
-- [REMINDER: Request your invitation to the Oregon UAS Innovation Showcase](https://siliconflorist.com/2026/11/04/reminder-request-your-invitation-to-the-oregon-uas-innovation-showcase/)
-- [Remembering Aaron Swartz: Portland Civic Lab hosts free screening of The Internet’s Own Boy](https://siliconflorist.com/2026/11/04/remembering-aaron-swartz-portland-civic-lab-hosts-free-screening-of-the-internets-own-boy/)
-- [Yak chats with Human Led Growth podcast](https://siliconflorist.com/2026/11/03/yak-chats-with-human-led-podcast/)
-- [From Bend Venture Conference 2026, “Betting on Oregon: A Candid Conversation”](https://siliconflorist.com/2026/11/03/from-bend-venture-conference-2026-betting-on-oregon-a-candid-conversation/)
+- [Kauffman Foundation says Oregon on average for starting businesses but below average for those businesses surviving](https://siliconflorist.com/2026/11/30/kauffman-foundation-says-oregon-on-average-for-starting-businesses-but-below-average-for-those-businesses-surviving/)
+- [Startup and tech events for this week](https://siliconflorist.com/2026/11/30/startup-and-tech-events-for-this-week-8/)
+- [Portland, one building at a time](https://siliconflorist.com/2026/11/25/portland-one-building-at-a-time/)
+- [NedSpace, no longer](https://siliconflorist.com/2026/11/25/nedspace-no-longer/)
+- [REMINDER: Yes, we’re still doing the watch party this week](https://siliconflorist.com/2026/11/25/reminder-yes-were-still-doing-the-watch-party-this-week/)
 
 There are shows now, too: **Portland, Oregon, Startup News**, **Startup Stories with Silicon Florist**, and **The Long Con**, which is exactly as advisable as it sounds. All of them live on [YouTube](https://youtube.com/@turoczy_) and wherever you get podcasts.
 
@@ -187,7 +187,7 @@ Thirty years of it. The first half was marketing jobs at venture funded tech sta
 
 ## Index
 
-Everything I can find a record of — 279 entries and counting. Some of it I remember fondly. Some of it I remember differently than the people who were there.
+Everything I can find a record of — 280 entries and counting. Some of it I remember fondly. Some of it I remember differently than the people who were there.
 
 ### Keynotes, conference talks, and panels
 
@@ -322,6 +322,7 @@ Everything I can find a record of — 279 entries and counting. Some of it I rem
 - [*Customer.io* — Portland customer messaging platform, and a charter member of the quiet generation of Portland startups that just execute](https://customer.io/)
 - [*Freeland Spirits* — Jill Kuehler’s women-owned Portland distillery, where the grain is grown on Cory Carman’s Oregon ranch and everything else starts from scratch](https://freelandspirits.com/)
 - [*Graze* — feed-building on Bluesky’s open social protocol, so the algorithm is yours instead of somebody else’s](https://www.graze.social/)
+- [*Revino* — Newberg’s returnable, refillable glass wine bottles, so Oregon wineries can wash and reuse a bottle instead of making a new one](https://www.revinobottles.com/)
 - [*Riff* — Bend cold brew coffee, since reinvented as an energy drink. My position is marked failed, which is how a fair number of these go](https://letsriff.com/)
 - [*The Sports Bra* — Jenny Nguyen’s bar that only shows women’s sports, which turned out to be a very good idea](https://thesportsbraofficial.com/)
 - [*Tender Loving Empire* — Portland record label and craft shops, proving you can build a company out of making things by hand](https://tenderlovingempire.com/)
