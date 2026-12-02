@@ -26,6 +26,7 @@ GROUPS = [
  ("2009","InnoTech Conference &mdash; &ldquo;To Blog Or Not to Blog&rdquo;","https://www.slideshare.net/slideshow/20090422innotechblogornot/1361308"),
  ("archival","OEN PubTalk, Portland &mdash; &ldquo;The Tech Startup Scene in Portland&rdquo;",""),
  ("2026","PubTalks Fireside Chat, Eugene &mdash; two decades of Oregon startups","https://www.tickettailor.com/events/collaborativeedo/2023310"),
+ ("2026","UpStart Collective, Portland &mdash; &ldquo;Wikipedia at 25,&rdquo; fireside chat with Selena Deckelmann, Wikimedia Foundation","https://luma.com/8mg6dt0g"),
  ("2025","FOSSY &mdash; &ldquo;Cooking Up Community: Build the Fire, Embrace Every Ingredient, Always Stir the Pot&rdquo;","https://2025.fossy.us/speaker/profile/486/index.html"),
  ("multiple","Kobe, Japan &mdash; invited keynote on regional ecosystem development",""),
  ("multiple","Muscat, Oman &mdash; invited keynote on building on local assets instead of cloning Silicon Valley",""),

@@ -98,11 +98,11 @@ I've been writing [**Silicon Florist**](https://siliconflorist.com) since 2007. 
 
 Some of the latest things I'm writing about:
 
-- [Kauffman Foundation says Oregon on average for starting businesses but below average for those businesses surviving](https://siliconflorist.com/2026/11/30/kauffman-foundation-says-oregon-on-average-for-starting-businesses-but-below-average-for-those-businesses-surviving/)
-- [Startup and tech events for this week](https://siliconflorist.com/2026/11/30/startup-and-tech-events-for-this-week-8/)
-- [Portland, one building at a time](https://siliconflorist.com/2026/11/25/portland-one-building-at-a-time/)
-- [NedSpace, no longer](https://siliconflorist.com/2026/11/25/nedspace-no-longer/)
-- [REMINDER: Yes, we’re still doing the watch party this week](https://siliconflorist.com/2026/11/25/reminder-yes-were-still-doing-the-watch-party-this-week/)
+- [One last #social_beer gathering to close out 2026](https://siliconflorist.com/2026/12/01/one-last-social_beer-gathering-to-close-out-2026/)
+- [It’s most definitely a rainy day. Governor Kotek proposes tapping into reserves to fund economic development.](https://siliconflorist.com/2026/12/01/its-most-definitely-a-rainy-day-governor-kotek-proposes-tapping-into-reserves-to-fund-economic-development/)
+- [Latino Founders seeks mentors for 2027 programs](https://siliconflorist.com/2026/12/01/latino-founders-seeks-mentors-for-2027-programs/)
+- [Before you pile more physical media into your music collection this holiday season, get a handle on what you already own with Sides](https://siliconflorist.com/2026/12/01/before-you-pile-more-physical-media-into-your-music-collection-this-holiday-season-get-a-handle-on-what-you-already-own-with-sides/)
+- [One last IRL gathering for the Portland Startups Slack crew… and you](https://siliconflorist.com/2026/12/01/one-last-irl-gathering-for-the-portland-startups-slack-crew-and-you/)
 
 There are shows now, too: **Portland, Oregon, Startup News**, **Startup Stories with Silicon Florist**, and **The Long Con**, which is exactly as advisable as it sounds. All of them live on [YouTube](https://youtube.com/@turoczy_) and wherever you get podcasts.
 
@@ -187,11 +187,12 @@ Thirty years of it. The first half was marketing jobs at venture funded tech sta
 
 ## Index
 
-Everything I can find a record of — 280 entries and counting. Some of it I remember fondly. Some of it I remember differently than the people who were there.
+Everything I can find a record of — 281 entries and counting. Some of it I remember fondly. Some of it I remember differently than the people who were there.
 
 ### Keynotes, conference talks, and panels
 
 - 2026 — [PubTalks Fireside Chat, Eugene — two decades of Oregon startups](https://www.tickettailor.com/events/collaborativeedo/2023310)
+- 2026 — [UpStart Collective, Portland — “Wikipedia at 25,” fireside chat with Selena Deckelmann, Wikimedia Foundation](https://luma.com/8mg6dt0g)
 - 2025 — [FOSSY — “Cooking Up Community: Build the Fire, Embrace Every Ingredient, Always Stir the Pot”](https://2025.fossy.us/speaker/profile/486/index.html)
 - 2024 — [Silicon Forest Tech Summit — introducing the inaugural summit](https://www.youtube.com/watch?v=i3uXRPMEcGs)
 - 2022 — [Founder University — “How to Write Investor Updates,” plus the metrics that matter (CAC, LTV, churn)](https://www.youtube.com/watch?v=dgz-Ud4fq6w)
