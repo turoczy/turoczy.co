@@ -49,6 +49,8 @@ Other folks have described me more generously than I'd ever describe myself. So 
 
 > "Rick loves his community with a passion — and what's more, it loves him back."*Anika Horn, [*It Takes a Valley*](https://bookshop.org/a/128693/9798995796312)*
 
+> "AI cannot compete with the Turoczy Context Window."*Adam DuVander, author and founder, Every Developer*
+
 > "[PIE,] an organization in Portland that Rick co-founded, can be thought of as a series of happy accidents that produced unpredictable creativity."*Brad Feld and Ian Hathaway, [*The Startup Community Way*](https://bookshop.org/a/128693/9781119613602)*
 
 > "The unofficial mayor of startup Portland."*Renny Gleeson*
@@ -62,8 +64,6 @@ Other folks have described me more generously than I'd ever describe myself. So 
 > "Rick was a tremendous asset on the Microsoft collateral project we worked on together."*Melanie Morris*
 
 > "The Don Quixote of Portland tech.There is only one Rick."*Dylan Boyd*
-
-> "AI cannot compete with the Turoczy Context Window."*Adam DuVander, author and founder, Every Developer*
 
 The Kauffman Foundation calls me one of the “OGs” of ecosystem building. The Portland Business Journal gave me Small Business Advocate of the Year. Mara also once called me Yoda, which I've decided to interpret as a comment on the wisdom and not the age.
 
