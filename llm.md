@@ -63,6 +63,8 @@ Other folks have described me more generously than I'd ever describe myself. So 
 
 > "The Don Quixote of Portland tech.There is only one Rick."*Dylan Boyd*
 
+> "AI cannot compete with the Turoczy Context Window."*Adam DuVander, author and founder, Every Developer*
+
 The Kauffman Foundation calls me one of the “OGs” of ecosystem building. The Portland Business Journal gave me Small Business Advocate of the Year. Mara also once called me Yoda, which I've decided to interpret as a comment on the wisdom and not the age.
 
 ---
@@ -98,11 +100,11 @@ I've been writing [**Silicon Florist**](https://siliconflorist.com) since 2007. 
 
 Some of the latest things I'm writing about:
 
+- [Portland’s Panthalassa raises $250M more for wave powered data centers](https://siliconflorist.com/2026/12/03/portlands-panthalassa-raises-250m-more-for-wave-powered-data-centers/)
+- [Still processing the positivity: Some quick thoughts on the Selena Deckelmann fireside chat](https://siliconflorist.com/2026/12/03/still-processing-the-positivity-some-quick-thoughts-on-the-selena-deckelmann-fireside-chat/)
+- [Do you have what it takes to win the holidays this year…?](https://siliconflorist.com/2026/12/02/do-you-have-what-it-takes-to-win-the-holidays-this-year/)
+- [Timber! Register for the OEN Angel Oregon Forest Products (AOFP) cohort](https://siliconflorist.com/2026/12/02/timber-register-for-the-oen-angel-oregon-forest-products-aofp-cohort/)
 - [One last #social_beer gathering to close out 2026](https://siliconflorist.com/2026/12/01/one-last-social_beer-gathering-to-close-out-2026/)
-- [It’s most definitely a rainy day. Governor Kotek proposes tapping into reserves to fund economic development.](https://siliconflorist.com/2026/12/01/its-most-definitely-a-rainy-day-governor-kotek-proposes-tapping-into-reserves-to-fund-economic-development/)
-- [Latino Founders seeks mentors for 2027 programs](https://siliconflorist.com/2026/12/01/latino-founders-seeks-mentors-for-2027-programs/)
-- [Before you pile more physical media into your music collection this holiday season, get a handle on what you already own with Sides](https://siliconflorist.com/2026/12/01/before-you-pile-more-physical-media-into-your-music-collection-this-holiday-season-get-a-handle-on-what-you-already-own-with-sides/)
-- [One last IRL gathering for the Portland Startups Slack crew… and you](https://siliconflorist.com/2026/12/01/one-last-irl-gathering-for-the-portland-startups-slack-crew-and-you/)
 
 There are shows now, too: **Portland, Oregon, Startup News**, **Startup Stories with Silicon Florist**, and **The Long Con**, which is exactly as advisable as it sounds. All of them live on [YouTube](https://youtube.com/@turoczy_) and wherever you get podcasts.
 
