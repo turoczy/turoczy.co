@@ -191,8 +191,8 @@ Everything I can find a record of — 281 entries and counting. Some of it I rem
 
 ### Keynotes, conference talks, and panels
 
-- 2026 — [PubTalks Fireside Chat, Eugene — two decades of Oregon startups](https://www.tickettailor.com/events/collaborativeedo/2023310)
 - 2026 — [UpStart Collective, Portland — “Wikipedia at 25,” fireside chat with Selena Deckelmann, Wikimedia Foundation](https://luma.com/8mg6dt0g)
+- 2026 — [PubTalks Fireside Chat, Eugene — two decades of Oregon startups](https://www.tickettailor.com/events/collaborativeedo/2023310)
 - 2025 — [FOSSY — “Cooking Up Community: Build the Fire, Embrace Every Ingredient, Always Stir the Pot”](https://2025.fossy.us/speaker/profile/486/index.html)
 - 2024 — [Silicon Forest Tech Summit — introducing the inaugural summit](https://www.youtube.com/watch?v=i3uXRPMEcGs)
 - 2022 — [Founder University — “How to Write Investor Updates,” plus the metrics that matter (CAC, LTV, churn)](https://www.youtube.com/watch?v=dgz-Ud4fq6w)
