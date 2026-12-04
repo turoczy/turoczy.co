@@ -61,8 +61,6 @@ Other folks have described me more generously than I'd ever describe myself. So 
 
 > "I would work with Rick again in a heartbeat."*Leslie Constans*
 
-> "Rick was a tremendous asset on the Microsoft collateral project we worked on together."*Melanie Morris*
-
 > "The Don Quixote of Portland tech.There is only one Rick."*Dylan Boyd*
 
 The Kauffman Foundation calls me one of the “OGs” of ecosystem building. The Portland Business Journal gave me Small Business Advocate of the Year. Mara also once called me Yoda, which I've decided to interpret as a comment on the wisdom and not the age.
